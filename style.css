@@ -1,0 +1,38 @@
+body{
+    background-color: gainsboro;
+}
+*{
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+.shaxmat{
+    margin: 0 auto;
+    border: 80px solid black;
+    width: 1600px;
+    height: 1600px;
+}
+ul{
+   display: flex;
+   align-items: center;
+   justify-content: center; 
+   margin: 0;
+   padding: 0;
+}
+li{
+    width: 200px;
+    height: 200px;
+    text-align: center;
+}
+ul:nth-child(odd) li:nth-child(odd){
+    background-color: white;
+}
+ul:nth-child(odd) li:nth-child(even){
+    background-color: rgb(3, 147, 3);
+}
+ul:nth-child(even) li:nth-child(odd){
+    background-color: rgb(3, 147, 3);
+}
+ul:nth-child(even) li:nth-child(even){
+    background-color: white;
+}
